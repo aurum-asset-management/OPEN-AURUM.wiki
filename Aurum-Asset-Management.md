@@ -4,6 +4,8 @@
 * <a href="#2"> OPEN AURUM [GOLD]
 * <a href="#3"> World’s First Gold Mine Backed Token
 * <a href="#4"> Open Aurum [ GOLD ] Security Token Offering Program
+* <a href="#5"> The Open Aurum Ecosystem
+* <a href="#6"> Contact Us
 
 
 ## <a id="1"> **Introduction**
@@ -35,3 +37,28 @@ Open Aurum will create liquidity events following production milestones whereby 
 Aurum Asset Management raises funds via an ICO offering 420 million GOLD tokens at US$1.00 per Open Aurum [ GOLD ] token and sold at various discounts during the presale period. The proceeds will cover the capital for development and operation costs for our gold extraction and mining equipment. We have signed to be the sole partner of Madagascar’s Societe Mineral Jin Xin Sarl U, a fully licensed and operational mining company, and any gold mined will be minted, accumulated as well as stored indefinitely to back the value of the our Stable Gold token [ GLDS ]. At any point in time, only 30% of the token total will be liquid and available on the market. Aurum Asset Management will hold its 70% in a transparent escrow account，where its proceeds will only be used for the acquisition of future mining plots, servicing and maintain our equipment and board approved expenses. In Q2 2019, the Open Aurum [ GOLD ] token will be listed on at least one major crypto exchange, providing liquidity to all its token holders.
 
 The management team is confident that the accumulation of Gold in the Open Aurum reserve, our stringent due diligence, long term revenue projection and the opportunity of holding real stake in a gold mining business with confirmed gold mining partners will have a positive effect on the Open Aurum [ GOLD ] market price for all early subscribers.
+
+## <a id="5"> **The Open Aurum Ecosystem**
+
+* The Open Aurum Ecosystem <br>
+    • Our ecosystem is powered by two native tokens: GLDS and GOLD
+    • GOLD is our primary product, the security token of Aurum Asset Management whose value is backed by physical gold mines and their production
+    • GLDS is our stable coin, backed by gold providing a safe haven for cryptocurrencies owners
+
+* STABLEGOLD [GLDS] <br>
+    • The gold standard for value exchange in the Ethereum ecosystem
+    • Each token represents 1 gram of 99.99 gold
+    • Records can be publicly accessed and verified using our Asset Explorer
+    • Zero fractional reserves
+    • Physical redemption can be done with appointed partners
+
+* OPEN AURUM [ GOLD ]  <br>
+    • Our ecosystem is powered by two native tokens: GLDS and GOLD.
+    • Tradable and transferable
+    • To be listed on a number of Crypto Exchanges, the first being Coineal Exchange
+    • Quarterly reported inner Gold value I.e. a stable and increasing Gold Floor linked to smart contract
+    • GOLD can be used to purchase quarterly in-depth market commentary and analysis on all crypto and Gold developments
+    • GOLD held in the most secure Ethereum wallet
+    • Dividends will be given as GLDS, where token holders can exchange for physical gold
+
+
