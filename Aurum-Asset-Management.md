@@ -41,24 +41,24 @@ The management team is confident that the accumulation of Gold in the Open Aurum
 ## <a id="5"> **The Open Aurum Ecosystem**
 
 * The Open Aurum Ecosystem <br>
-    • Our ecosystem is powered by two native tokens: GLDS and GOLD
-    • GOLD is our primary product, the security token of Aurum Asset Management whose value is backed by physical gold mines and their production
-    • GLDS is our stable coin, backed by gold providing a safe haven for cryptocurrencies owners
+    • Our ecosystem is powered by two native tokens: GLDS and GOLD<br>
+    • GOLD is our primary product, the security token of Aurum Asset Management whose value is backed by physical gold mines and their production<br>
+    • GLDS is our stable coin, backed by gold providing a safe haven for cryptocurrencies owners<br>
 
 * STABLEGOLD [GLDS] <br>
-    • The gold standard for value exchange in the Ethereum ecosystem
-    • Each token represents 1 gram of 99.99 gold
-    • Records can be publicly accessed and verified using our Asset Explorer
-    • Zero fractional reserves
-    • Physical redemption can be done with appointed partners
+    • The gold standard for value exchange in the Ethereum ecosystem<br>
+    • Each token represents 1 gram of 99.99 gold<br>
+    • Records can be publicly accessed and verified using our Asset Explorer<br>
+    • Zero fractional reserves<br>
+    • Physical redemption can be done with appointed partners<br>
 
 * OPEN AURUM [ GOLD ]  <br>
-    • Our ecosystem is powered by two native tokens: GLDS and GOLD.
-    • Tradable and transferable
-    • To be listed on a number of Crypto Exchanges, the first being Coineal Exchange
-    • Quarterly reported inner Gold value I.e. a stable and increasing Gold Floor linked to smart contract
-    • GOLD can be used to purchase quarterly in-depth market commentary and analysis on all crypto and Gold developments
-    • GOLD held in the most secure Ethereum wallet
-    • Dividends will be given as GLDS, where token holders can exchange for physical gold
+    • Our ecosystem is powered by two native tokens: GLDS and GOLD.<br>
+    • Tradable and transferable<br>
+    • To be listed on a number of Crypto Exchanges, the first being Coineal Exchange<br>
+    • Quarterly reported inner Gold value I.e. a stable and increasing Gold Floor linked to smart contract<br>
+    • GOLD can be used to purchase quarterly in-depth market commentary and analysis on all crypto and Gold developments<br>
+    • GOLD held in the most secure Ethereum wallet<br>
+    • Dividends will be given as GLDS, where token holders can exchange for physical gold<br>
 
 
