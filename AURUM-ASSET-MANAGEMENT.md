@@ -1,4 +1,4 @@
-![OA]()
+![OA](https://github.com/aurum-asset-management/OPEN-AURUM/blob/master/OA%20Logo.png)
 
 * <a href="#1"> Introduction
 * <a href="#2"> OPEN AURUM [GOLD]
