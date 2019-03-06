@@ -1,3 +1,5 @@
+![OA]()
+
 * <a href="#1"> Introduction
 * <a href="#2"> OPEN AURUM [GOLD]
 
