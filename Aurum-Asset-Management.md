@@ -61,4 +61,12 @@ The management team is confident that the accumulation of Gold in the Open Aurum
     • GOLD held in the most secure Ethereum wallet<br>
     • Dividends will be given as GLDS, where token holders can exchange for physical gold<br>
 
+## <a id="5"> **Contact Us**
+
+Website: www.openaurum.io
+Email: contact@openaurum.io
+
+
+
+
 
