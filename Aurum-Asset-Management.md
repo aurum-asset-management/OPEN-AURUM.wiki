@@ -17,14 +17,14 @@ Open Aurum [ GOLD ] is a gold mined backed token which aims to provide financing
 
 ## <a id="3"> **World’s First Gold Mine Backed Token**
 
-* Limited Supply
+* Limited Supply <br>
 Only 30% of total tokens will be circulated in the public markets
 
-* Profitable
+* Profitable <br>
 Open Aurum Token holders will benefit directly and share in the profitability from the production of Gold at source.
 
-* Long Term Growth
+* Long Term Growth <br>
 As Aurum Asset Management continues to add new mining projects into the platform, projected gold production will continue to increase, leading to increased valuation of the Open Aurum Token
 
-* Liquidity
+* Liquidity <br>
 Open Aurum will create liquidity events following production milestones whereby each token holder will receive a dividend payable in physical gold, StableGold (GLDS) or even in Fiat currency.
